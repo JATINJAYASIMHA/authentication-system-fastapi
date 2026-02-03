@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Auth System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>User Authentication System</h2>
+
+<div class="box">
+    <h3>Signup</h3>
+    <input id="su_email" placeholder="Email">
+    <input id="su_password" type="password" placeholder="Password">
+    <button onclick="signup()">Signup</button>
+</div>
+
+<div class="box">
+    <h3>Login</h3>
+    <input id="li_email" placeholder="Email">
+    <input id="li_password" type="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+</div>
+
+<div class="box">
+    <h3>Profile</h3>
+    <button onclick="getProfile()">View Profile</button>
+    <pre id="profile"></pre>
+</div>
+
+<div class="box">
+    <h3>Password Reset</h3>
+    <input id="rp_email" placeholder="Email">
+    <button onclick="requestReset()">Request Reset</button><br><br>
+    <input id="rp_token" placeholder="Reset Token">
+    <input id="rp_newpass" type="password" placeholder="New Password">
+    <button onclick="resetPassword()">Reset Password</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
