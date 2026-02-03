@@ -54,21 +54,19 @@ Environment: Kali Linux
 
 Version Control: Git & GitHub
 
-📂 Project Structure
+## 📂 Project Structure
+
+```text
 auth_system/
-│
 ├── main.py            # FastAPI application
-├── security.py        # Hashing, JWT utilities
-├── database.py        # Database initialization
-├── users.db           # SQLite DB (ignored in Git)
-│
+├── security.py        # Password hashing & JWT logic
+├── database.py        # Database schema initialization
 ├── static/
 │   ├── index.html     # Frontend UI
 │   ├── style.css      # Styling
 │   └── script.js      # Frontend logic
-│
-├── .gitignore
-└── venv/              # Virtual environment (ignored)
+├── .gitignore         # Git ignore rules
+```
 
 🔐 API Endpoints
 Authentication
